@@ -1,7 +1,5 @@
 # FPV – STM32H743 flight controller
 
-*December 2025*
-
 <img src="images/v2.webp" alt="STM32H743 flight controller" width="520" />
 
 STM32 flight controller for a first-person-view racing drone. The controller has completed several successful test flights.
@@ -43,3 +41,7 @@ Built together with [Kaloyan Dimitrov](https://github.com/kaloyankdimitrov).
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+---
+
+*December 2025*
