@@ -22,8 +22,8 @@ STM32 flight controller for a first-person-view racing drone. The controller has
 ## Wiring Diagram
 
 <p align="left">
-  <img src="images/wiring-top.webp" alt="Top view wiring diagram with pad labels" height="350" />
-  <img src="images/wiring-bottom.webp" alt="Bottom view wiring diagram with JST-SH connector pinouts" height="350" />
+  <img src="images/wiring-top.webp" alt="Top view wiring diagram with pad labels" width="49.5%" />
+  <img src="images/wiring-bottom.webp" alt="Bottom view wiring diagram with JST-SH connector pinouts" width="46.5%" />
 </p>
 
 ## Test Notes
